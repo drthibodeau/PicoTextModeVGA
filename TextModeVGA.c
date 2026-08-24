@@ -26,7 +26,7 @@ uint nextCharCol = 0;                   // next free char location (cursor posit
 uint nextCharRow = 0;
 
 uint charRowOffset = 0;                 // row offset for line scrolling
-uint pixOffset = 0;                     // row offset for pixel scrolling.  
+uint pixOffset = 0;                     // row offset for pixel scrolling  
 
 uint nextCharBufferWord;                // frame buffer word that contains pixel row 0 for next character. set by set_nextCharBufferWord
 int nextCharWordOffset;                 // the offset within frame buffer word (little endian format). set by set_nextCharBufferWord 
